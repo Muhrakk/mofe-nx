@@ -4,17 +4,17 @@
     "title": "Sphaira",
     "author": "NaGaa95, ITotalJustice",
     "category": "tool",
-    "version": "1.1.1",
+    "version": "1.1.2",
     "url": "https://github.com/NaGaa95/sphaira/releases",
     "license": "GPLv3",
     "description": "A feature-rich homebrew menu.",
     "details": "Sphaira is a modern homebrew menu and file-management environment.\n\nIt includes a homebrew launcher, file browser, game and application management, install support, MTP and FTP functionality, App Store integration, forwarder creation, theme support, and a wide range of utility features.\n\nThis package installs Sphaira to `sd:/switch/sphaira/sphaira.nro`.",
     "binary": "/switch/sphaira/sphaira.nro"
   },
-  "changelog": "1.1.1\n\n# Sphaira 1.1.1\n\n### Switch 2 :\n- Added MTP support.\n- Added Appstore with [Brewstore](https://github.com/HerXayah/brewstore)'s catalog.\n- Added the album back to FTP and MTP.\n\n### Switch :\n- The homebrew menu now refreshes when an .nro is copied, deleted or renamed over MTP (also on Switch 2).\n- Fixed missing display version in NSP names for updates exported from the game card. ([#445](https://github.com/NaGaa95/sphaira/pull/445), @strongt1me)\n- Compacted the file viewer's text list. ([#449](https://github.com/NaGaa95/sphaira/pull/449), @dragonflylee)",
+  "changelog": "1.1.2\n\n# Sphaira 1.1.2\n\n### Switch 2 :\n- Added Joy-Con mouse support.\n- Added Games, with launching, exporting, deleting, archiving and creating saves.\n  - Games with a personalised ticket can't be exported.\n- Added USB export to PC.\n- Added the content folders and the games folder over FTP and MTP.\n- Added the user and system partitions over FTP and in the file browser.\n- Game icons are now loaded at full size.\n- Updated the Appstore to Brewstore's new catalog.\n- Fixed the crash when exiting with +.\n\n### Switch :\n- MTP and FTP installs now continue after a failed file. ([#462](https://github.com/NaGaa95/sphaira/pull/462), @HoangTheBoss)\n- USB export can skip titles the PC already has, with `usb_export.py --library`. ([#469](https://github.com/NaGaa95/sphaira/pull/469), @epicgamefan)\n- Ownfoil shows the install state on its cards and skips duplicate installs. ([#458](https://github.com/NaGaa95/sphaira/pull/458), @jigsandev)\n- Improved NSZ and XCZ installs. ([#461](https://github.com/NaGaa95/sphaira/pull/461), @HoangTheBoss)\n- Fixed WebDAV showing wrong file sizes and missing files, and made browsing faster. ([#459](https://github.com/NaGaa95/sphaira/pull/459), @dragonflylee)",
   "assets": [
     {
-      "url": "https://github.com/NaGaa95/sphaira/releases/download/1.1.1/sphaira.zip",
+      "url": "https://github.com/NaGaa95/sphaira/releases/download/1.1.2/sphaira.zip",
       "type": "zip",
       "zip": [
         {
