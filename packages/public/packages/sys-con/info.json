@@ -2,10 +2,10 @@
  "title": "sys-con",
  "description": "Use USB controllers from other consoles on Nintendo Switch.",
  "author": "cathery, o0Zz",
- "version": "2.1.2",
+ "version": "2.1.3",
  "license": "MIT",
  "url": "https://github.com/o0Zz/sys-con/releases",
  "category": "tool",
  "details": "sys-con is a sysmodule that adds support for third-party USB controllers.\n\nIt supports a wide range of HID and XInput-compatible gamepads, including PlayStation, Xbox, PC controllers, arcade sticks, wheels, and other USB input devices. Controllers can be used in docked mode or through a compatible USB-C OTG adapter in handheld mode.\n\nConfiguration files under `sd:/config/sys-con/` allow you to customize button mappings, stick and trigger behavior, deadzones, polling settings, controller profiles, and other device-specific options.",
- "changelog": "2.1.2\n\n## ChangeLog\n- Fix sys-con stopping when two USB controllers are plugged at the same time (#134)"
+ "changelog": "2.1.3\n\n# Changelog\n- Fixed network controller input not coming back after a Wi-Fi reconnect\n- Fixed generic Xbox 360 Wireless Receivers (#139)\n- Fixed rumble in mitm mode for homebrew installed as an application, such as forwarders and Sphaira (#138)\n- Rumble now works on generic HID controllers that have no output endpoint (#140)\n- Added Betop controllers: 20bc-5500, 11c0-5506, 11c0-9105, 11c2-2208, 8380-1850 (#140)\n- Added Genius MaxFire G-12U mapping"
 }
