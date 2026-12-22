@@ -1,0 +1,11 @@
+{
+ "title": "Moonlight",
+ "description": "Stream PC games to your Nintendo Switch.",
+ "author": "XITRIX",
+ "version": "1.5.0",
+ "license": "GPL-3.0",
+ "url": "https://github.com/XITRIX/Moonlight-Switch",
+ "category": "tool",
+ "details": "Moonlight is a streaming client. Features configurable streaming quality and controller input. Don't run in applet mode",
+ "changelog": "v1.5.0\n\nNew:\n- App forwarder generator\n- Fully native Metal renderer for Apple platforms -> better performance and smoother rendering\n- VisionOS support\n- Windows x64 and ARM support\n- DirectX 11 support on Windows\n- Android armeabi-v7a support\n- Native resolution scale setting\n\nImprovements:\n- Major performance improvements\n- Non-blocking Metal rendering\n- Metal is now the default renderer on macOS\n- Mac touchpad input improvements\n- Wake on LAN improvements with cancellation UI\n- Localization improvements\n- Deko3D improvements\n- Removed the 60 FPS cap for the SOPS setting\n\n\nFixes:\n- FFmpeg frame processing and error handling fixes\n- Android crash fix\n- Windows file path handling fix\n- Vision Pro mouse input fix\n- Crash on exit fix\n\n\nFull Changelog: https://github.com/XITRIX/Moonlight-Switch/compare/v1.4.0...v1.5.0"
+}
