@@ -253,5 +253,12 @@
     "expected_files": [
       "atmosphere/package3"
     ]
+  },
+  "moonlight-switch": {
+    "github": "XITRIX/Moonlight-Switch",
+    "pkgbuild": "packages/moonlight-switch/pkgbuild.json",
+    "strip_v": true,
+    "asset_exact": "Moonlight-Switch.nro",
+    "asset_type": "file"
   }
 }
