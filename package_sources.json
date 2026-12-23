@@ -253,5 +253,12 @@
     "strip_v": true,
     "asset_exact": "Moonlight-Switch.nro",
     "asset_type": "file"
+  },
+  "artemis-switch": {
+    "github": "antoinebou12/Artemis-Switch",
+    "pkgbuild": "packages/artemis-switch/pkgbuild.json",
+    "strip_v": true,
+    "asset_exact": "Artemis-Switch.nro",
+    "asset_type": "file"
   }
 }

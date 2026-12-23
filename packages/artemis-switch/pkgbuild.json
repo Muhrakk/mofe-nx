@@ -1,0 +1,26 @@
+{
+  "package": "artemis-switch",
+  "info": {
+    "title": "Artemis-Switch",
+    "author": "antoinebou12",
+    "category": "tool",
+    "version": "1.5.5",
+    "url": "https://github.com/antoinebou12/Artemis-Switch",
+    "license": "GPL-3.0",
+    "description": "Stream PC games to your Nintendo Switch.",
+    "details": "Artemis is a streaming client with improved frame pacing, FSR upscaling, sharpening, configurable streaming profiles, and detailed performance statistics. Don't run in applet mode.",
+    "binary": "/switch/Artemis-Switch/Artemis-Switch.nro"
+  },
+  "changelog": "v1.5.5\n\n## What's Changed\n* Feat/remote tailscale by @tisoga in https://github.com/antoinebou12/Artemis-Switch/pull/69\n\n## New Contributors\n* @tisoga made their first contribution in https://github.com/antoinebou12/Artemis-Switch/pull/69\n\n**Full Changelog**: https://github.com/antoinebou12/Artemis-Switch/compare/v1.5.4...v1.5.5",
+  "assets": [
+    {
+      "url": "https://github.com/antoinebou12/Artemis-Switch/releases/download/v1.5.5/Artemis-Switch.nro",
+      "type": "update",
+      "dest": "/switch/Artemis-Switch/Artemis-Switch.nro"
+    },
+    {
+      "type": "icon",
+      "url": "icon.png"
+    }
+  ]
+}
