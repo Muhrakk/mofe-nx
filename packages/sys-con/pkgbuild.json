@@ -11,7 +11,7 @@
     "details": "sys-con is a sysmodule that adds support for third-party USB controllers.\n\nIt supports a wide range of HID and XInput-compatible gamepads, including PlayStation, Xbox, PC controllers, arcade sticks, wheels, and other USB input devices. Controllers can be used in docked mode or through a compatible USB-C OTG adapter in handheld mode.\n\nConfiguration files under `sd:/config/sys-con/` allow you to customize button mappings, stick and trigger behavior, deadzones, polling settings, controller profiles, and other device-specific options.",
     "binary": false
   },
-  "changelog": "2.2.0\n\n# Changelog\n- Added Ultrahand overlay package\n- Added Mapping presets (Switchable live from Ultrahand)\n- Racing preset (ZR/ZL become analogic and drive the right stick) - from @nikchester\n- Analog ZL/ZR for GameCube controllers (from @PSTosT)\n- Fixed a black screen when starting a game after quitting another one in mitm mode (#143)\n- Added Turtle Beach Rematch Core (10f5-7114)\n- Lower memory use in hiddbg mode",
+  "changelog": "2.2.0\n\n# Changelog\n- Fixed a black screen when starting a game after quitting another one in mitm mode (#143)\n- Reduce memory usage for hiddbg mode\n- Added Ultrahand overlay package\n- Added Mapping presets (Switchable live from Ultrahand)\n- Added Racing preset - Allow ZR/ZL analog (From right stick) - from @nikchester\n- Added support for Analog ZL/ZR for GameCube controllers (from @PSTosT)\n- Added Controller Turtle Beach Rematch Core (10f5-7114)",
   "assets": [
     {
       "url": "https://github.com/o0Zz/sys-con/releases/download/2.2.0/sys-con-2.2.0.zip",
